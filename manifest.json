@@ -1,0 +1,11 @@
+{
+  "id": "vault-explainer",
+  "name": "Vault Explainer",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Generates a map of an inherited vault or folder: hubs, conventions, and a guided reading order.",
+  "author": "Aguila1989",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/Aguila1989",
+  "fundingUrl": "https://buymeacoffee.com/aguila1989"
+}
